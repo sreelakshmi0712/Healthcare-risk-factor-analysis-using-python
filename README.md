@@ -1,0 +1,1 @@
+The project is to analyze a healthcare dataset using Python to understand how demographic, lifestyle, and clinical factors influence patient health and hospitalization outcomes through effective data cleaning, exploratory analysis, and visualization.
